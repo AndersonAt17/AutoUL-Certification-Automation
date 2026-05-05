@@ -1,0 +1,11 @@
+part_id,category,manufacturer,model,description
+1,COMMUNICATION CARD,DENON,DEST17 ARRAY 4880,"UHF PER communication module for serial connection RS-422, RS-485 and Ethernet"
+2,SEMICONDUCTOR,SAMSUNG,ARMS CHIP,"High-performance ARM-based semiconductor chip"
+3,AIR COOLER,HITMAKER,ARMS 410024A,"Reset Valve / TSCA(Check) Power core(option) / CSAA Rated Current"
+4,DARK CABLE,AMAZON,PTTAL,"100 ~ AGS 1.1 / SRI(LG) / BRK ~ KRP1 / SRI(LG) / CSQON"
+5,POWER SUPPLY,LG,PSU-2200,"Industrial power supply unit 220V/12V conversion"
+6,CIRCUIT BREAKER,HYUNDAI,HCB-3000,"3-phase circuit breaker 30A rated"
+7,CONNECTOR,MOLEX,MX-4420,"Multi-pin industrial connector IP67 rated"
+8,TRANSFORMER,SAMWHA,STF-500,"Step-down transformer 500VA"
+9,FUSE,LITTELFUSE,LF-250V-10A,"Ceramic fuse 250V 10A fast-blow"
+10,RELAY,OMRON,G2R-2-SN,"Power relay DPDT 5A 250VAC"
