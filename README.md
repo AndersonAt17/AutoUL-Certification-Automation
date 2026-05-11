@@ -1,3 +1,21 @@
+# AutoUL — Automated UL Certification Data Scraper & Excel Report Generator
+
+> **English Summary**: AutoUL is an **Engineering Process Automation (RPA)** solution designed to automate the collection of UL (Underwriters Laboratories) certification data. It replaces the manual search-and-copy workflow by programmatically accessing member-only web portals, extracting specific safety standards using RegEx, and auto-populating complex Excel templates without losing pre-existing formulas.
+
+## 🚀 Key Highlights
+* **Web Scraping & Authentication**: Automated secure session handling and data extraction from member-only portals using Python.
+* **Regex-based Data Parsing**: Implemented sophisticated Regular Expressions to clean and select specific certification fields from unstructured HTML/JSON data.
+* **Excel Workflow Automation**: Leveraged `openpyxl` to inject data into professional-grade Excel report formats, preserving existing business logic and styles.
+* **Efficiency Boost**: Significantly reduced manual labor hours for safety specification documentation for industrial electrical components.
+
+## 🛠 Tech Stack
+* **Language**: Python 3.11+
+* **Libraries**: Requests, BeautifulSoup4, Openpyxl, Pandas, RegEx
+* **Format**: Automated CSV-to-XLSX Pipeline
+
+---
+
+
 # AutoUL — UL 인증 데이터 자동 수집 및 엑셀 자동화 솔루션
 
 ## 개요
